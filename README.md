@@ -38,11 +38,13 @@ or personal projects when applicable, and label them honestly. -->
 4. Gather feedback, test assumptions, and iterate.
 5. Communicate decisions and trade-offs clearly.
 
-## Tools & skills
+## Tools & technologies
 
-**Design tools:** [Add only tools you can use and discuss confidently]
-
-**Methods:** [Add methods you have actually practiced]
+- **Design:** Canva
+- **Backend:** Node.js
+- **Databases:** MySQL, MongoDB
+- **AI:** Gemini, Copilot
+- **Development:** Visual Studio Code (VS Code)
 
 ## Let’s connect
 
